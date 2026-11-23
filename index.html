@@ -299,7 +299,10 @@
       <div class="block">
         <h3>1 · get termling</h3>
         <p>No sudo — installs to <code>~/.local/bin</code>.</p>
-<pre># default (zero-network) build
+<pre># macOS — Homebrew
+brew tap termling/termling && brew install termling
+
+# default (zero-network) build — macOS &amp; Linux
 curl -fsSL https://termling.github.io/install.sh | sh
 
 # …or the networked build
@@ -320,7 +323,7 @@ termling init fish | source     # fish
 # companion auto-spawns beside it.</pre>
       </div>
     </div>
-    <p class="note">Homebrew and <code>cargo install termling</code> land with the first published registry build · online panes stay inert until you set <code>TERMLING_ONLINE=1</code>.</p>
+    <p class="note"><code>cargo install termling</code> (crates.io) is the one install still pending publish — Homebrew, the one-liner, and prebuilt tarballs all work today · online panes stay inert until you set <code>TERMLING_ONLINE=1</code>.</p>
   </section>
 </main>
 
